@@ -1,0 +1,1 @@
+# haskell_workshop_monads_2026
